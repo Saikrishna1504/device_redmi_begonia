@@ -239,6 +239,9 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-miuicamera.xml \
     $(DEVICE_PATH)/configs/permissions/miuicamera-hiddenapi-package-whitelist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/miuicamera-hiddenapi-package-whitelist.xml
 
+# Lineage compat frameworks
+$(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
+
 # MediaTek frameworks
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 # PowerOffAlarm
