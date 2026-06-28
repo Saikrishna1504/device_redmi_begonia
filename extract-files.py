@@ -85,8 +85,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libmtkcam_stdutils.so': blob_fixup()
         .replace_needed('libutils.so', 'libutils-v30.so'),
 
-    ('vendor/bin/mnld',
-     'vendor/lib/libaalservice.so',
+    'vendor/bin/mnld': blob_fixup()
+        .replace_needed('libmnl.so', 'libmnl_mtk.so')
+        .add_needed('android.hardware.sensors@1.0-convert-shared.so'),
+
+    ('vendor/lib/libaalservice.so',
      'vendor/lib/libcam.utils.sensorprovider.so',
      'vendor/lib64/libaalservice.so',
      'vendor/lib64/libcam.utils.sensorprovider.so'): blob_fixup()
@@ -178,7 +181,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-mtk-neuron'): blob_fixup()
         .add_needed('libbase_shim.so'),
 
-    'vendor/lib/libmnl.so': blob_fixup()
+    'vendor/lib/libmnl_mtk.so': blob_fixup()
         .add_needed('libcutils.so'),
 
     'system/etc/init/init.vtservice.rc': blob_fixup()

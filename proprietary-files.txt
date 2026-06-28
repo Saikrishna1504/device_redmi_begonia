@@ -723,7 +723,7 @@ vendor/etc/MNL_Config.xml
 vendor/etc/mpe.conf
 vendor/etc/slp_conf
 vendor/lib/libDR.so
-vendor/lib/libmnl.so;DISABLE_CHECKELF
+vendor/lib/libmnl.so:vendor/lib/libmnl_mtk.so;FIX_SONAME;DISABLE_CHECKELF
 vendor/lib/librpc.so
 vendor/lib/libviagpsrpc.so
 vendor/lib64/hw/android.hardware.gnss@2.1-impl-mediatek.so
