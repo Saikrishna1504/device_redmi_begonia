@@ -184,21 +184,14 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libmnl_mtk.so': blob_fixup()
         .add_needed('libcutils.so'),
 
-    'system/etc/init/init.vtservice.rc': blob_fixup()
-        .regex_replace('/system_ext/bin/vtservice', '/system/bin/vtservice'),
-
-    'system/lib64/libmtk_vt_service.so': blob_fixup()
-        .add_needed('libshim_vtservice.so')
-        .add_needed('libgui_shim.so'),
-
-    'system/lib64/libimsma.so': blob_fixup()
+    'system_ext/lib64/libimsma.so': blob_fixup()
         .replace_needed('libsink.so', 'libsink-mtk.so'),
 
-    'system/lib64/libsink-mtk.so': blob_fixup()
+    'system_ext/lib64/libsink-mtk.so': blob_fixup()
         .add_needed('libaudioclient_shim.so')
         .add_needed('libgui_shim.so'),
 
-    'system/priv-app/ImsService/ImsService.apk': blob_fixup()
+    'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('blob-patches/ImsService/'),
 
     'vendor/bin/hw/mtkfusionrild': blob_fixup()
