@@ -1190,10 +1190,6 @@ system_ext/priv-app/ImsService/ImsService.apk|2ab7de89728b43c3bf78a395153323e124
 system_ext/priv-app/MtkGbaService/MtkGbaService.apk|f7b8f38c7fb81dd47c30d6feee63ce8ff2f00fd4
 system_ext/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk|d20b88c787fed1348ae8709bf24e99537067ac6d
 
-system/framework/mediatek-common.jar|2d76dac9118fcad456ab432ce17ed9d7a5ce1932
-system/framework/mediatek-framework.jar
-system/framework/mediatek-telecom-common.jar
-system/framework/mediatek-telephony-common.jar|b0f42c4e40301cf9a2b297a31c8ce315e52ad306
 
 # Sensors
 vendor/lib64/hw/sensors.mt6785.so
