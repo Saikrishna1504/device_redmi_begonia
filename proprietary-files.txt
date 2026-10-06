@@ -53,8 +53,6 @@ vendor/lib64/libbt-vendor.so
 vendor/lib64/libbluetooth_relayer.so
 vendor/lib64/libbluetoothem_mtk.so
 
-# Bluetooth (A2DP)
-vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 
 # Camera
 vendor/bin/hw/camerahalserver
