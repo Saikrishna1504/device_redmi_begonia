@@ -1154,7 +1154,6 @@ vendor/lib64/libverno.so
 vendor/lib64/libvia-ril.so
 vendor/lib64/libwapi.so
 vendor/lib64/libwo.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex@2.0.so
 vendor/lib64/vendor.mediatek.hardware.videotelephony@1.0.so;MODULE_SUFFIX=-vendor
 
 # Radio (IMS) - from Pacman B4.1-260813-0941
@@ -1211,7 +1210,6 @@ vendor/bin/netdagent
 vendor/etc/init/netdagent.rc
 vendor/lib64/libforkexecwrap.so
 vendor/lib64/libifcutils_mtk.so
-vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
 # Thermal
 vendor/bin/mi_thermald
