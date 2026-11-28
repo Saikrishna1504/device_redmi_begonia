@@ -242,7 +242,6 @@ ro.vendor.smvr.p2batch.vga=16
 vendor.mtk.vdec.waitkeyframeforplay=9
 
 # Mediatek
-debug.mediatek.disp_decompress=1
 debug.mediatek.game_pq_enable=1
 ro.mtk_soter_support=1
 ro.vendor.mediatek.platform=MT6785
