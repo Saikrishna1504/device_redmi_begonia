@@ -143,11 +143,6 @@ private fun NavToolbarItem(
             checkedContainerColor = primaryColor,
             checkedContentColor = onPrimaryColor
         ),
-        shapes = ToggleButtonDefaults.shapes(
-            androidx.compose.foundation.shape.CircleShape,
-            androidx.compose.foundation.shape.CircleShape,
-            androidx.compose.foundation.shape.CircleShape
-        ),
         modifier = modifier.height(56.dp)
     ) {
         Row(
