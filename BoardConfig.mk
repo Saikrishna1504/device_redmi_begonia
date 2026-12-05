@@ -154,5 +154,8 @@ WIFI_DRIVER_STATE_OFF := "0"
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Inherit from the proprietary version
 include vendor/redmi/begonia/BoardConfigVendor.mk
