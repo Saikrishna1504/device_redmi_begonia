@@ -98,10 +98,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.keymaster@4.0-service.beanpod': blob_fixup()
         .add_needed('libshim_beanpod.so'),
 
-    'system/lib64/libsource.so': blob_fixup()
-        .add_needed('libshim_vtservice.so')
-        .add_needed('libui_shim.so'),
-
     'vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b': blob_fixup()
         .add_needed('libshim_c2.so')
         .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so')

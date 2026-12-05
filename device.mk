@@ -153,8 +153,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     MtkInCallService \
     libshim_c2 \
-    libshim_camera \
-    libshim_vtservice
+    libshim_camera
 
 # NFC
 PRODUCT_COPY_FILES += \
