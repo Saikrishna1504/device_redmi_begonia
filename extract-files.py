@@ -287,6 +287,7 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(b'\\\x3f\x91\\\x24\x71\x1a\x01\x89\x1a', b'\x29\x7d\x00\x11\x3a\x69\x1b\x12'),
     ('system/lib64/libcamera_algoup_jni.xiaomi.so',
      'system/lib64/libcamera_mianode_jni.xiaomi.so'): blob_fixup()
+        .add_needed('libgui_shim.so')
         .binary_regex_replace(
             b'\xe2\x03\x00\x91\xe0\x03\x13\xaa\x41\x00\x80\x52',
             b'\x60\x42\x00\x91\xa1\x01\x80\x52\x42\x00\x80\x52',
