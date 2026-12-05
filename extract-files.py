@@ -187,6 +187,9 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libaudioclient_shim.so')
         .add_needed('libgui_shim.so'),
 
+    'system_ext/lib64/libmtk_vt_service.so': blob_fixup()
+        .add_needed('libgui_shim.so'),
+
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('blob-patches/ImsService/'),
 
