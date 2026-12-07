@@ -6,12 +6,17 @@ genfscon sysfs /devices/platform/fingerprint/hw_reset                           
 genfscon sysfs /devices/platform/fingerprint/do_wakeup                                                                          u:object_r:sysfs_fingerprint:s0
 genfscon sysfs /devices/platform/fingerprint/fpid_get                                                                           u:object_r:sysfs_fingerprint:s0
 genfscon sysfs /devices/platform/1100a000.spi0/spi_master/spi0/spi0.0/authen_fd/performance                                     u:object_r:sysfs_fingerprint:s0
+genfscon sysfs /devices/platform/soc/1100a000.spi/spi_master/spi0/spi0.0/authen_fd/performance                                 u:object_r:sysfs_fingerprint:s0
 
 # Graphics / GPU
 genfscon sysfs /devices/platform/13040000.mali                                                                                  u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/soc/13040000.mali                                                                              u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/soc/13040000.gpu                                                                               u:object_r:sysfs_gpu:s0
 
 # Leds
 genfscon sysfs /devices/platform/11016000.i2c5/i2c-5/5-0034/mt6360_pmu_rgbled.4.auto/leds                                       u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/platform/soc/11016000.i2c/i2c-5/5-0034/mt6360_pmu_rgbled.8.auto/leds                                    u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/platform/soc/11016000.i2c/i2c-5/5-0034/mt6360_pmu_rgbled.4.auto/leds                                    u:object_r:sysfs_leds:s0
 genfscon sysfs /devices/platform/leds-mt65xx/leds/lcd-backlight                                                                 u:object_r:sysfs_leds:s0
 
 # Torch
@@ -20,10 +25,13 @@ genfscon sysfs /devices/platform/flashlights_mt6360/torchbrightness             
 
 # Power supply
 genfscon sysfs /devices/platform/1101b000.i2c8/i2c-8/8-001d/power_supply                                                        u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/soc/1101b000.i2c/i2c-8/8-001d/power_supply                                                     u:object_r:sysfs_batteryinfo:s0
 
 # USB
 genfscon sysfs /devices/platform/rt-pd-manager/typec/port0/                                                                     u:object_r:sysfs_usb_nonplat:s0
 genfscon sysfs /devices/platform/usb0                                                                                           u:object_r:sysfs_usb_nonplat:s0
+genfscon sysfs /devices/platform/soc/usb0                                                                                       u:object_r:sysfs_usb_nonplat:s0
+genfscon sysfs /devices/platform/soc/11201000.usb0                                                                              u:object_r:sysfs_usb_nonplat:s0
 # Wakeup (4.19 sysfs)
 genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6359-pmic/mt6359-rtc/rtc/rtc0/wakeup                           u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6359-pmic/mt6359-rtc/wakeup                                    u:object_r:sysfs_wakeup:s0
@@ -45,3 +53,14 @@ genfscon sysfs /devices/platform/1100f000.i2c3/i2c-3/3-0028/wakeup              
 genfscon sysfs /devices/platform/1101b000.i2c8/i2c-8/8-001d/power_supply/parallel/wakeup                                        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1101b000.i2c8/i2c-8/8-001d/power_supply/wireless/wakeup                                        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/fingerprint/wakeup                                                                             u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1000d000.pwrap/1000d000.pwrap:mt6359-pmic/mt6359-rtc/rtc/rtc0/wakeup                       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1000d000.pwrap/1000d000.pwrap:mt6359-pmic/mt6359-rtc/wakeup                                u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1000d000.pwrap/1000d000.pwrap:mt6359-pmic/mt635x-auxadc/wakeup                             u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1100a000.spi/spi_master/spi0/spi0.0/wakeup                                                 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11016000.i2c/i2c-5/5-0034/mt6360_pmu_chg.6.auto/wakeup                                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11016000.i2c/i2c-5/5-004e/tcpc/type_c_port0/dual-role-type_c_port0/wakeup                  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/usb0/wakeup                                                                                u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11201000.usb0/wakeup                                                                       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1100f000.i2c/i2c-3/3-0028/wakeup                                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1101b000.i2c/i2c-8/8-001d/power_supply/parallel/wakeup                                     u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1101b000.i2c/i2c-8/8-001d/power_supply/wireless/wakeup                                     u:object_r:sysfs_wakeup:s0
