@@ -22,6 +22,8 @@
 # External-Devices (SDCARD | OTG)
 /devices/platform/externdevice*                      auto                  auto    defaults                                                               voldmanaged=sdcard1:auto,encryptable=userdata
 /devices/platform/11230000.mmc*                      auto                  auto    defaults                                                               voldmanaged=sdcard1:auto,encryptable=userdata
+/devices/platform/soc/11240000.mmc*                  auto                  auto    defaults                                                               voldmanaged=sdcard1:auto,encryptable=userdata
+/devices/platform/11240000.mmc*                      auto                  auto    defaults                                                               voldmanaged=sdcard1:auto,encryptable=userdata
 /devices/platform/usb3_xhci*                         auto                  auto    defaults                                                               voldmanaged=usbotg:auto
 /devices/platform/soc/11201000.usb0/11200000.xhci*   auto                  auto    defaults                                                               voldmanaged=usbotg:auto
 /devices/platform/usb0/11200000.xhci*                auto                  auto    defaults                                                               voldmanaged=usbotg:auto

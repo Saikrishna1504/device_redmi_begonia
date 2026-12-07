@@ -882,7 +882,7 @@ on property:sys.boot_completed=1
 # start EAS+ / UCLAMP
 on property:sys.boot_completed=1
     write /proc/cpufreq/cpufreq_sched_disable 0
-    write /proc/sys/kernel/sched_migration_cost_ns 200000
+    write /sys/kernel/debug/sched/migration_cost_ns 200000
 
     # Configure DVFS
     write /sys/kernel/ged/hal/dvfs_margin_value 10
