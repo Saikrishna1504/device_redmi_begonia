@@ -885,7 +885,6 @@ vendor/bin/epdg_wod
 vendor/bin/ipsec_mon
 vendor/bin/gsm0710muxd
 vendor/bin/muxreport
-vendor/bin/rttv;DISABLE_CHECKELF
 vendor/bin/starter
 vendor/bin/stroke
 vendor/bin/volte_imcb
