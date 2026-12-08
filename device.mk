@@ -170,7 +170,15 @@ PRODUCT_PACKAGES += \
     com.android.nfc_extras \
     Tag
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6785
+
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
+
 # Overlays
+$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
+
 DEVICE_PACKAGE_OVERLAYS += \
     $(DEVICE_PATH)/overlay \
     $(DEVICE_PATH)/overlay-lineage
@@ -308,13 +316,11 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Tethering
 PRODUCT_PACKAGES += \
-    NcmTetheringOverlay \
-    TetheringConfigOverlay
+    NcmTetheringOverlay
 
 # Thermal
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.mediatek
-
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
 
@@ -336,13 +342,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     hostapd \
     wpa_supplicant \
-    WifiResOverlay \
     wlan_assistant
 
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service-lazy \
     wpa_supplicant.conf
-
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     $(DEVICE_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf

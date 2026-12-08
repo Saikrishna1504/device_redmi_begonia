@@ -1,5 +1,0 @@
-runtime_resource_overlay {
-    name: "WifiResOverlay",
-    theme: "WifiResOverlay",
-    vendor: true
-}
